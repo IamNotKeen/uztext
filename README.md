@@ -3,6 +3,7 @@
 **Uzbek phone numbers and Latin/Cyrillic text, done right.** Zero dependencies, typed, with a command line tool.
 
 [![CI](https://github.com/IamNotKeen/uztext/actions/workflows/ci.yml/badge.svg)](https://github.com/IamNotKeen/uztext/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/uztext?color=15171A)](https://pypi.org/project/uztext/)
 ![Python](https://img.shields.io/badge/python-3.10%2B-15171A)
 ![License](https://img.shields.io/badge/license-MIT-15171A)
 
