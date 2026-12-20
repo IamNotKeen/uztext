@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "uztext"
+version = "0.1.0"
+description = "Uzbek phone numbers (+998) and Latin/Cyrillic transliteration that follows the official rules"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Konstantin K.", email = "hello@kobzi.dev" }]
+keywords = ["uzbek", "uzbekistan", "transliteration", "latin", "cyrillic", "phone", "998", "telegram"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Text Processing :: Linguistic",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+uztext = "uztext.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/IamNotKeen/uztext"
+Issues = "https://github.com/IamNotKeen/uztext/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uztext"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 125
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["uztext"]
